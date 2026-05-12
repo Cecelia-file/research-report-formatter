@@ -1,0 +1,4 @@
+rendered_check/
+__pycache__/
+.DS_Store
+*.pyc
